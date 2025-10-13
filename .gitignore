@@ -1,0 +1,78 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+MANIFEST
+
+# PyInstaller
+*.spec
+
+# Alembic
+alembic/__pycache__/
+alembic/versions/*.pyc
+# keep version scripts, ignore temp files
+alembic/versions/__pycache__/
+alembic/script.py.mako~
+
+# Logs and debug
+*.log
+*.out
+*.err
+logs/
+debug.log
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.*
+.cache
+pytest_cache/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Environments
+.env
+.env.*
+!env.example
+!.env.example
+
+# Databases
+*.db
+*.sqlite3
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS / misc
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+*.pid
+*.tar
+**/pgdata/
+**/postgres-data/
